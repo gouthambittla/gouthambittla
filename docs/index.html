@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>My year, playable | Goutham Bittla</title>
+<meta name="description" content="Four playable scenes drawn from Goutham Bittla's real GitHub contributions.">
+<style>
+:root{--bg:#0d0b08;--ink:#f6f0e6;--soft:#b5aa9a;--line:#3a3229;--amber:#ffb224;--card:#16130f}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 -apple-system,'Segoe UI',Roboto,Arial,sans-serif}
+main{max-width:1000px;margin:auto;padding:32px 16px 80px}
+header{display:flex;gap:16px;align-items:end;justify-content:space-between;flex-wrap:wrap}
+h1{font-size:34px;line-height:1.1;letter-spacing:-.02em;margin:0}
+h2{font-size:21px;margin:0}
+p{margin:4px 0 12px;color:var(--soft);max-width:68ch}
+section{margin-top:44px}
+.stage{position:relative;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--card)}
+canvas{display:block;width:100%;height:auto;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.tip{position:absolute;left:0;top:0;pointer-events:none;background:#fdf3dc;color:#2b2115;font-size:13px;font-weight:600;padding:4px 10px;border-radius:7px;white-space:nowrap;opacity:0;transition:opacity .12s}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+button{font:inherit;font-size:14px;color:var(--ink);background:#241e17;border:1px solid var(--line);border-radius:8px;padding:7px 14px;cursor:pointer}
+button:hover{border-color:var(--amber)}
+button:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
+button[aria-pressed=true]{background:var(--amber);color:#1c1508;border-color:var(--amber)}
+a{color:var(--amber)}
+footer{margin-top:48px;color:var(--soft)}
+</style></head><body><main>
+<header><div><h1>My year, playable</h1><p>Four scenes drawn from my real GitHub contributions. Move, drag and click.</p></div><button id="snd" aria-pressed="false">Sound is off</button></header>
+<section id="bulbs"><h2>Lightbulb suns</h2><p>Swipe through the bulbs to swing them, or drag one into its neighbours. Click a bulb to switch it off. With the lights out, your mouse becomes a torch.</p></section>
+<section id="train"><h2>Night train</h2><p>Drag the train to pull it along, and hover over a window to see who was working late. Click the engine for the whistle, or the moon for sunrise.</p></section>
+<section id="live"><h2>Live show</h2><p>The spotlights follow your mouse and the crowd jumps where you point. Keep moving to build the energy up to an encore. Click the band or the crowd.</p></section>
+<section id="tree"><h2>The porcupine tree</h2><p>Get close and the quills bristle towards you. Click a branch and it fires them, then grows new ones.</p></section>
+<footer>Made by <a href="https://github.com/gouthambittla">Goutham Bittla</a>. The numbers refresh every Monday.</footer>
+</main>
+<noscript><main><p>These scenes need JavaScript. The same numbers are on <a href="https://github.com/gouthambittla">my GitHub profile</a>.</p></main></noscript>
+<script src="data.js"></script>
+<script>document.querySelector('header').after(document.getElementById(FEATURED) ?? '')</script>
+<script src="core.js"></script>
+<script src="bulbs.js"></script>
+<script src="train.js"></script>
+<script src="live.js"></script>
+<script src="tree.js"></script>
+</body></html>

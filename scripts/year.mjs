@@ -34,4 +34,6 @@ const scene = makeScenes(cal)[name];
 if (!scene) throw new Error(`Unknown scene: ${name}`);
 const images = Object.entries(THEMES).map(([mode, t]) => [mode, scene.draw(scene.night ? THEMES.dark : t)]);
 for (const [mode, image] of images) writeFileSync(new URL(`../assets/year-${mode}.svg`, import.meta.url), image);
+// The playable page (docs/) uses the same numbers and opens on the same scene.
+writeFileSync(new URL('../docs/data.js', import.meta.url), `const FEATURED = ${JSON.stringify(name)};\nconst CAL = ${JSON.stringify(cal)};\n`);
 console.log(`${name}: ${cal.totalContributions} contributions`);

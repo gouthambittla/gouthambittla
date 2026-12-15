@@ -13,6 +13,7 @@ on:
 
 permissions:
   contents: write
+  pages: write
 
 jobs:
   refresh:
@@ -28,9 +29,13 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           SCENE: ${{ inputs.scene != 'auto' && inputs.scene || '' }}
       - name: Commit if changed
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
-          git diff --quiet -- assets && exit 0
+          git diff --quiet -- assets docs && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "chore: refresh contribution scene" -- assets
+          git commit -m "chore: refresh contribution scene" -- assets docs
           git push
+          # Pushes made with GITHUB_TOKEN may not rebuild GitHub Pages, so ask for it.
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
