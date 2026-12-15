@@ -35,6 +35,7 @@ I'm a full stack engineer with nearly 3 years of experience shipping production 
 - Delivered full stack features across microservices that connect with Salesforce, Microsoft Dynamics, Kafka, billing and ticketing.
 - Built a Claude Code workflow covering specification, code generation, debugging and review.
 - Wrote a recursive renderer that builds complex forms from backend data, and mentored 2 interns in React.
+- Cut the hardware needed to connect 15 devices at work in half, from 4 adapters to 2, with knapsack-style optimization ([write-up](https://www.linkedin.com/feed/update/urn:li:activity:7421620503746043905/)).
 
 ## Toolbox
 
@@ -46,13 +47,3 @@ I'm a full stack engineer with nearly 3 years of experience shipping production 
 <tr><th align="left">DevOps</th><td>Microservices, Kafka, Docker, Jenkins, Git</td></tr>
 <tr><th align="left">Testing and security</th><td>Jest, Playwright, SonarQube, OAuth2, RBAC</td></tr>
 </table>
-
-## Highlights
-
-- Cut the hardware needed to connect 15 devices at work in half, from 4 adapters to 2, with knapsack-style optimization ([write-up](https://www.linkedin.com/feed/update/urn:li:activity:7421620503746043905/)).
-- Solved 300+ data structures and algorithms problems on LeetCode.
-- Top 15 in Hacktoberfest and top 30 at the Cypher 2k25 hackathon.
-
-## Off the clock
-
-I was president of Chaitanya Vaadya, my college's music community, where we ran the Euphony, Live Lounge and Echoes events. Stagely is built for that world.
