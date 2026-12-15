@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="250" viewBox="0 0 410 250" role="img" aria-label="Meeting Assistant. Windows app with calendar sync, reminders and one-click Teams joins. Data stays encrypted locally.">
+<title>Meeting Assistant. Windows app with calendar sync, reminders and one-click Teams joins. Data stays encrypted locally.</title>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif}
+.m{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace}
+.n{animation:n 7s cubic-bezier(.2,.8,.2,1) -1.5s infinite}@keyframes n{0%,8%{opacity:0;transform:translateY(14px)}16%,90%{opacity:1;transform:none}100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x=".5" y=".5" width="409" height="249" rx="12" fill="#16130f" stroke="#3a3229"/>
+<path d="M22 24V98" stroke="#3a3229"/><path d="M95.2 24V98" stroke="#3a3229"/><path d="M168.4 24V98" stroke="#3a3229"/><path d="M241.60000000000002 24V98" stroke="#3a3229"/><path d="M314.8 24V98" stroke="#3a3229"/><path d="M388 24V98" stroke="#3a3229"/>
+<rect x="30" y="32" width="84" height="20" rx="5" fill="#2b251e"/><rect x="132" y="58" width="60" height="20" rx="5" fill="#2b251e"/>
+<rect x="30" y="76" width="66" height="20" rx="5" fill="#2b251e"/>
+<path d="M174 20V100" stroke="#ff6b3d" stroke-width="2"/><circle cx="174" cy="20" r="4" fill="#ff6b3d"/>
+<g class="n"><rect x="204" y="32" width="184" height="58" rx="9" fill="#ffb224"/>
+<text x="218" y="56" font-size="14" font-weight="700" fill="#1c1508">Design review</text>
+<text x="218" y="76" font-size="12.5" fill="#1c1508">in 10 minutes</text>
+<rect x="334" y="49" width="42" height="24" rx="6" fill="#1c1508"/><text x="355" y="65.5" text-anchor="middle" font-size="12.5" font-weight="700" fill="#ffb224">Join</text></g>
+<text x="22" y="144" font-size="20" font-weight="700" letter-spacing="-.3" fill="#f6f0e6">Meeting Assistant</text>
+<text x="388" y="143" text-anchor="end" font-size="12.5" font-weight="600" fill="#b5aa9a">In progress</text>
+<text x="22" y="169" font-size="14" fill="#b5aa9a">Windows app with calendar sync, reminders and</text>
+<text x="22" y="189" font-size="14" fill="#b5aa9a">one-click Teams joins. Data stays encrypted locally.</text>
+<text class="m" x="22" y="230" font-size="12" fill="#f6f0e6">Rust · Tauri · React · Claude API</text>
+</svg>

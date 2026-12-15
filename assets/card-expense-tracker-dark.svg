@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="250" viewBox="0 0 410 250" role="img" aria-label="Automated Expense Tracker. Turns bank and UPI texts into expenses. When the model is unsure, it asks you before saving.">
+<title>Automated Expense Tracker. Turns bank and UPI texts into expenses. When the model is unsure, it asks you before saving.</title>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif}
+.m{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace}
+.h{animation:h 7s ease-in-out -2s infinite}.h2{animation-delay:-1.65s}.h3{animation-delay:-1.3s}@keyframes h{0%,4%{opacity:0}12%,92%{opacity:1}100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x=".5" y=".5" width="409" height="249" rx="12" fill="#16130f" stroke="#3a3229"/>
+<path d="M34 22H376a12 12 0 0 1 12 12V86a12 12 0 0 1-12 12H22V34a12 12 0 0 1 12-12Z" fill="#2b251e"/>
+<text class="m" x="72" y="55" text-anchor="middle" font-size="14" fill="#f6f0e6">Rs 250</text>
+<g class="h "><rect x="36" y="37" width="72" height="26" rx="5" fill="#ffb224"/><text class="m" x="72" y="55" text-anchor="middle" font-size="14" font-weight="700" fill="#1c1508">Rs 250</text>
+<text x="72" y="84" text-anchor="middle" font-size="12" font-weight="600" fill="#b5aa9a">amount</text></g><text class="m" x="142" y="55" text-anchor="middle" font-size="14" fill="#b5aa9a">paid to</text>
+<text class="m" x="212" y="55" text-anchor="middle" font-size="14" fill="#f6f0e6">SWIGGY</text>
+<g class="h h2"><rect x="176" y="37" width="72" height="26" rx="5" fill="#ffb224"/><text class="m" x="212" y="55" text-anchor="middle" font-size="14" font-weight="700" fill="#1c1508">SWIGGY</text>
+<text x="212" y="84" text-anchor="middle" font-size="12" font-weight="600" fill="#b5aa9a">merchant</text></g><text class="m" x="272" y="55" text-anchor="middle" font-size="14" fill="#b5aa9a">via</text>
+<text class="m" x="320" y="55" text-anchor="middle" font-size="14" fill="#f6f0e6">UPI</text>
+<g class="h h3"><rect x="296" y="37" width="48" height="26" rx="5" fill="#ffb224"/><text class="m" x="320" y="55" text-anchor="middle" font-size="14" font-weight="700" fill="#1c1508">UPI</text>
+<text x="320" y="84" text-anchor="middle" font-size="12" font-weight="600" fill="#b5aa9a">method</text></g>
+<text x="22" y="144" font-size="20" font-weight="700" letter-spacing="-.3" fill="#f6f0e6">Automated Expense Tracker</text>
+<text x="388" y="143" text-anchor="end" font-size="12.5" font-weight="600" fill="#b5aa9a">Android build</text>
+<text x="22" y="169" font-size="14" fill="#b5aa9a">Turns bank and UPI texts into expenses. When the</text>
+<text x="22" y="189" font-size="14" fill="#b5aa9a">model is unsure, it asks you before saving.</text>
+<text class="m" x="22" y="230" font-size="12" fill="#f6f0e6">React Native · Node.js · FastAPI · DistilBERT</text>
+</svg>

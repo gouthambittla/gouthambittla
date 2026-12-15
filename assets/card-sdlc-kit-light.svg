@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="250" viewBox="0 0 410 250" role="img" aria-label="sdlc-kit. Agents do the work, people approve it at three gates. A state engine decides what happens next.">
+<title>sdlc-kit. Agents do the work, people approve it at three gates. A state engine decides what happens next.</title>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif}
+.m{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace}
+.r{animation:r 9s linear infinite}@keyframes r{0%{transform:translateX(0)}10%,20%{transform:translateX(57px)}45%,55%{transform:translateX(228px)}62%,72%{transform:translateX(285px)}80%,96%{transform:translateX(342px);opacity:1}100%{transform:translateX(342px);opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x=".5" y=".5" width="409" height="249" rx="12" fill="#fdf8ef" stroke="#e3d8c5"/>
+<path d="M34 56H376" stroke="#e3d8c5" stroke-width="3"/>
+<circle cx="34" cy="56" r="8" fill="#ece2d0" stroke="#e3d8c5" stroke-width="2"/>
+<rect x="79" y="44" width="24" height="24" rx="4" transform="rotate(45 91 56)" fill="#fdf8ef" stroke="#f0a010" stroke-width="2.5"/><text x="91" y="95" text-anchor="middle" font-size="12.5" font-weight="600" fill="#665b4b">plan</text>
+<circle cx="148" cy="56" r="8" fill="#ece2d0" stroke="#e3d8c5" stroke-width="2"/>
+<circle cx="205" cy="56" r="8" fill="#ece2d0" stroke="#e3d8c5" stroke-width="2"/>
+<rect x="250" y="44" width="24" height="24" rx="4" transform="rotate(45 262 56)" fill="#fdf8ef" stroke="#f0a010" stroke-width="2.5"/><text x="262" y="95" text-anchor="middle" font-size="12.5" font-weight="600" fill="#665b4b">accept</text>
+<rect x="307" y="44" width="24" height="24" rx="4" transform="rotate(45 319 56)" fill="#fdf8ef" stroke="#f0a010" stroke-width="2.5"/><text x="319" y="95" text-anchor="middle" font-size="12.5" font-weight="600" fill="#665b4b">merge</text>
+<circle cx="376" cy="56" r="8" fill="#ece2d0" stroke="#e3d8c5" stroke-width="2"/>
+<circle class="r" cx="34" cy="56" r="6" fill="#dd4b1f"/>
+<text x="22" y="144" font-size="20" font-weight="700" letter-spacing="-.3" fill="#221c13">sdlc-kit</text>
+<text x="388" y="143" text-anchor="end" font-size="12.5" font-weight="600" fill="#665b4b">Claude Code plugin</text>
+<text x="22" y="169" font-size="14" fill="#665b4b">Agents do the work, people approve it at three</text>
+<text x="22" y="189" font-size="14" fill="#665b4b">gates. A state engine decides what happens next.</text>
+<text class="m" x="22" y="230" font-size="12" fill="#221c13">Node.js · Claude Code · Spec-driven delivery</text>
+</svg>
