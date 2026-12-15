@@ -47,3 +47,10 @@ I'm a full stack engineer with nearly 3 years of experience shipping production 
 <tr><th align="left">DevOps</th><td>Microservices, Kafka, Docker, Jenkins, Git</td></tr>
 <tr><th align="left">Testing and security</th><td>Jest, Playwright, SonarQube, OAuth2, RBAC</td></tr>
 </table>
+
+## My year on GitHub
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/equalizer-dark.svg">
+  <img src="assets/equalizer-light.svg" width="846" alt="My GitHub contributions over the last year, drawn as an equalizer with one bar per week.">
+</picture>
