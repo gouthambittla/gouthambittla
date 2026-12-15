@@ -50,7 +50,11 @@ I'm a full stack engineer with nearly 3 years of experience shipping production 
 
 ## My year on GitHub
 
+<a href="https://gouthambittla.github.io/gouthambittla/">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/year-dark.svg">
-  <img src="assets/year-light.svg" width="846" alt="My GitHub contributions over the last year, drawn as an animated scene that changes every week.">
+  <img src="assets/year-light.svg" width="846" alt="My GitHub contributions over the last year, drawn as an animated scene that changes every week. Opens a playable version.">
 </picture>
+</a>
+
+**[Play with it](https://gouthambittla.github.io/gouthambittla/)**: swing the bulbs, drag the train, set off an encore.
