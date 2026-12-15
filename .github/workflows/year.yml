@@ -1,9 +1,15 @@
-name: Refresh contribution equalizer
+name: Refresh contribution scene
 
 on:
   schedule:
     - cron: "17 3 * * 1" # Mondays, 03:17 UTC
   workflow_dispatch:
+    inputs:
+      scene:
+        description: Scene to show until the next Monday refresh (auto = this week's turn)
+        type: choice
+        default: auto
+        options: [auto, bulbs, train, live, tree]
 
 permissions:
   contents: write
@@ -17,13 +23,14 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - run: node scripts/equalizer.mjs
+      - run: node scripts/year.mjs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          SCENE: ${{ inputs.scene != 'auto' && inputs.scene || '' }}
       - name: Commit if changed
         run: |
           git diff --quiet -- assets && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "chore: refresh contribution equalizer" -- assets
+          git commit -m "chore: refresh contribution scene" -- assets
           git push
