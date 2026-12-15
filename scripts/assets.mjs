@@ -4,29 +4,36 @@ import { THEMES, svg } from './theme.mjs';
 
 const out = (name, s) => writeFileSync(new URL(`../assets/${name}.svg`, import.meta.url), s);
 
+// A git history that draws itself: branch, merge, release. Base styles are the finished state.
 function banner(t) {
-  const levels = [3, 5, 8, 6, 9, 7, 4, 6, 8, 5, 3, 4];
-  const base = 190, step = 14;
-  let bars = '';
-  levels.forEach((n, i) => {
-    const x = 612 + i * 17;
-    for (let s = 0; s < 10; s++) {
-      const y = base - s * step;
-      bars += `<rect x="${x}" y="${y}" width="12" height="9" rx="2" fill="${t.off}"/>`;
-      if (s < n) {
-        const top = s >= n - 2;
-        bars += `<rect x="${x}" y="${y}" width="12" height="9" rx="2" fill="${s > 7 ? t.hot : t.amber}"${top ? ` class="b" style="animation-delay:${-(i * 0.37 % 1.6).toFixed(2)}s;animation-duration:${(1.3 + (i % 4) * 0.25).toFixed(2)}s"` : ''}/>`;
-      }
-    }
-  });
-  return svg(846, 250, 'Goutham Bittla. Full Stack Software Engineer. Web, mobile and AI-powered products.',
-    `.b{animation:b 1.6s steps(1) infinite}@keyframes b{0%,55%{opacity:1}56%,100%{opacity:.12}}
-.in{animation:in .7s cubic-bezier(.2,.7,.2,1) both}.d{animation-delay:.15s}@keyframes in{from{opacity:0;transform:translateY(10px)}}`,
-    `<rect x=".5" y=".5" width="845" height="249" rx="14" fill="${t.bg}" stroke="${t.line}"/>
-<g class="in"><text x="40" y="112" font-size="66" font-weight="800" letter-spacing="-2.2" fill="${t.ink}">Goutham Bittla</text></g>
-<g class="in d"><text x="43" y="160" font-size="26" font-weight="600" fill="${t.ink}">Full Stack Software Engineer</text>
-<text x="43" y="194" font-size="26" fill="${t.soft}">Web, mobile and AI-powered products</text></g>
-${bars}`);
+  // Branch lines, with the % of the 8s loop where each starts and finishes drawing.
+  const lines = [
+    { d: 'M8 112H206', color: t.soft, from: 2, to: 60 },
+    { d: 'M40 112C60 112 54 50 78 50H128C152 50 146 112 166 112', color: t.amber, from: 12, to: 46 },
+    { d: 'M64 112C80 112 76 162 94 162H114C132 162 128 112 144 112', color: t.hot, from: 20, to: 42 },
+  ];
+  // Commits: x, y, colour, and the % where each pops in.
+  const commits = [
+    [8, 112, t.soft, 3], [40, 112, t.soft, 11], [78, 50, t.amber, 22], [103, 50, t.amber, 29], [128, 50, t.amber, 36],
+    [104, 162, t.hot, 32], [144, 112, t.soft, 42], [166, 112, t.soft, 48], [206, 112, t.soft, 60],
+  ];
+  const css = `.g{stroke-dasharray:1 1;animation:8s ease-in-out infinite}
+${lines.map((l, i) => `.g${i}{animation-name:g${i}}@keyframes g${i}{0%,${l.from}%{stroke-dashoffset:1;visibility:hidden}${l.from + 0.5}%{visibility:visible}${l.to}%,100%{stroke-dashoffset:0}}`).join('\n')}
+.c,.tag{transform-box:fill-box;transform-origin:center;animation:8s ease-out infinite}
+${commits.map(([, , , at], i) => `.c${i}{animation-name:c${i}}@keyframes c${i}{0%,${at}%{transform:scale(0)}${at + 3}%{transform:scale(1.4)}${at + 5}%,100%{transform:none}}`).join('\n')}
+.tag{animation-name:tag}@keyframes tag{0%,64%{opacity:0;transform:translateY(10px) scale(.7)}69%{opacity:1;transform:scale(1.12)}72%,100%{opacity:1;transform:none}}
+.all{animation:all 8s infinite}@keyframes all{0%,95%{opacity:1}99%,100%{opacity:0}}`;
+  return svg(846, 250, 'Goutham Bittla. Full Stack Software Engineer. Web, mobile and AI-powered products.', css,
+`<rect x=".5" y=".5" width="845" height="249" rx="14" fill="${t.bg}" stroke="${t.line}"/>
+<text x="40" y="112" font-size="66" font-weight="800" letter-spacing="-2.2" fill="${t.ink}">Goutham Bittla</text>
+<text x="43" y="160" font-size="26" font-weight="600" fill="${t.ink}">Full Stack Software Engineer</text>
+<text x="43" y="194" font-size="26" fill="${t.soft}">Web, mobile and AI-powered products</text>
+<g transform="translate(592 35)"><g class="all">
+${lines.map((l, i) => `<path class="g g${i}" pathLength="1" d="${l.d}" fill="none" stroke="${l.color}" stroke-width="4" stroke-linecap="round"/>`).join('\n')}
+${commits.map(([x, y, color], i) => `<circle class="c c${i}" cx="${x}" cy="${y}" r="8" fill="${t.bg}" stroke="${color}" stroke-width="4"/>`).join('\n')}
+<text class="c c3" x="103" y="32" text-anchor="middle" font-size="13" font-weight="600" fill="${t.soft}">feature</text>
+<g class="tag"><rect x="174" y="68" width="46" height="26" rx="8" fill="${t.hot}"/><text x="197" y="86" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">v1.0</text></g>
+</g></g>`);
 }
 
 const card = (t, { title, tag, lines, stack, art, css = '' }) => svg(410, 250, `${title}. ${lines.join(' ')}`, css,
