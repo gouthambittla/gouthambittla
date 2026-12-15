@@ -1,11 +1,11 @@
-// Draws the last year of GitHub contributions as a scene that changes every Monday.
+// Draws the last year of GitHub contributions as an animated scene, refreshed every Monday.
 // GITHUB_TOKEN=... [SCENE=bulbs|train|live|tree] node scripts/year.mjs
 import { writeFileSync } from 'node:fs';
 import { THEMES } from './theme.mjs';
 import { makeScenes } from './scenes.mjs';
 
-// One entry per week, then it repeats. Reorder, add or remove names to change the rotation.
-const ROTATION = ['bulbs', 'train', 'bulbs', 'live', 'bulbs', 'tree'];
+// One entry per week, then it repeats. Add 'train', 'live' or 'tree' to rotate scenes again.
+const ROTATION = ['bulbs'];
 const FIRST_MONDAY = Date.UTC(2026, 11, 14);
 
 const login = process.env.PROFILE_LOGIN || 'gouthambittla';
